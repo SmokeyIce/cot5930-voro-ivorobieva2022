@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/qwen3:8b",
+  "mcp": {
+    "servers": {
+      "linux-auditor": {
+        "type": "local",
+        "protocol": "legacy",
+        "codemode": false,
+        "command": ["uv", "run", "python", "-m", "auditor.server"]
+      }
+    }
+  },
+  "permissions": [
+    {
+      "action": "linux-auditor_apply_approved_remediation",
+      "resource": "*",
+      "effect": "ask"
+    }
+  ]
+}

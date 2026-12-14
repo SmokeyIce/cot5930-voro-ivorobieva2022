@@ -1,0 +1,6 @@
+# Demo configuration file for the remediation demonstration.
+# Synthetic content only -- no secrets, passwords, or real credentials.
+# Before the demo:  chmod 666 demo/app_config.txt
+# After remediation the auditor sets this file to mode 0600 (with a .bak backup).
+service_name=example-app
+log_level=info
